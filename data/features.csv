@@ -1,0 +1,7 @@
+feature_id;feature_name;description
+FT001;Instant Transfers;Core money transfer feature for P2P payments
+FT002;Budget Planner;Personal finance planning and budgeting tool
+FT003;Savings Vaults;Sub-accounts for saving towards specific goals
+FT004;Crypto Wallet;Buy and hold selected crypto assets
+FT005;Card Controls;Freeze card, set limits, manage security
+FT006;Rewards Hub;Cashback and rewards for spending
